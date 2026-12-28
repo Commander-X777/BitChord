@@ -74,6 +74,5 @@ La siguiente lista resume las funciones descritas por el proyecto original. **No
 
 Instala aplicaciones únicamente si confías en su procedencia. Este repositorio no contiene el código fuente ni instrucciones de compilación.
 
-## <a id="atribucion"></a>Proyecto original y atribución
+## <a id="atribucion"></a>Proyecto original 
 
-BitChord y su código fuente pertenecen a su proyecto y titulares correspondientes. La descripción de funciones, las imágenes y las marcas referidas aquí se atribuyen a [TeamBitChord/BitChord](https://github.com/TeamBitChord/BitChord). Consulta el repositorio original para ver la licencia aplicable, el código, los créditos y los avisos completos. Este repositorio personal no debe confundirse con el oficial.
