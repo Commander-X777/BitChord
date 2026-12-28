@@ -10,9 +10,6 @@
   <p><a href="#descarga">Descarga</a> · <a href="#funciones">Funciones</a> · <a href="#instalacion">Instalación</a> · <a href="#atribucion">Atribución</a></p>
 </div>
 
-> [!NOTE]
-> **Este es un repositorio personal y no oficial.** BitChord es un proyecto independiente; este repositorio no está afiliado, respaldado ni conectado con TeamBitChord, YouTube o Google. Para consultar el código fuente y las publicaciones oficiales, visita [TeamBitChord/BitChord](https://github.com/TeamBitChord/BitChord).
-
 <div align="center">
   <a href="https://github.com/TeamBitChord/BitChord">
     <img src="https://raw.githubusercontent.com/TeamBitChord/BitChord/main/Banner.png" alt="Banner del proyecto BitChord" width="100%" />
