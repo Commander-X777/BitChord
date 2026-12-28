@@ -22,8 +22,6 @@
 |---|---:|---|---:|
 | [BitChord-v1.11.1_arm64-v8a.apk](./BitChord-v1.11.1_arm64-v8a.apk) | 1.11.1 | ARM64 (`arm64-v8a`) | 49 MB |
 
-La versión indicada se basa en el nombre del archivo recibido. El proyecto original publica versiones y artefactos en su [página oficial de versiones](https://github.com/TeamBitChord/BitChord/releases).
-
 ## <a id="funciones"></a>Funciones
 
 La siguiente lista resume las funciones descritas por el proyecto original. **No es una auditoría del APK de este repositorio ni confirma que todas estén disponibles en la versión 1.11.1.**
